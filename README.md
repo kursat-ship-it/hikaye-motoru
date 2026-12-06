@@ -22,7 +22,7 @@ Motor yalnızca ilginç fikir veya atmosfer üretmez. Bir spekülatif kuralın b
 
 ## Klasörler
 
-- `kurallar/`: çekirdek, hikâye tasarımı, Kural ve Nedensellik Kartı, eksenler, yazım, denetim, platform/güvenlik, trop kaydırma ve klişe sözlüğü
+- `kurallar/`: çekirdek, hikâye tasarımı, mekanizma kataloğu, Kural ve Nedensellik Kartı, eksenler, yazım, denetim, platform/güvenlik, trop kaydırma ve klişe sözlüğü
 - `bankalar/`: kaynak kategorileri, rastgele havuz, yerel doku
 - `motor/`: aşama talimatları
 - `hafiza/`: tur durumu, hikâye kayıtları, seçimler ve klişe fikirler
@@ -33,15 +33,16 @@ Motor yalnızca ilginç fikir veya atmosfer üretmez. Bir spekülatif kuralın b
 
 ## Kalite önceliği
 
-1. Tek ve anlaşılır spekülatif kural: mekanizma, sınır, bedel, gözlenebilir sonuç.
+1. Tek ve anlaşılır spekülatif kural: mekanizma, tetikleyici, sınır, bedel, gözlenebilir sonuç.
 2. Karakterin somut isteği ve gerçek karşı güç.
 3. Sahne içinde zorlaşan seçim, bedel ve nedensel sonuç.
-4. Tek dinleyişte anlaşılma, doğal Türkçe ve duygusal etki.
-5. Ritim, görsel üretilebilirlik ve biçim.
-6. Eksen rotasyonu.
+4. Kural ile final eylemi arasında açık mantık eşleşmesi.
+5. Tek dinleyişte anlaşılma, doğal Türkçe ve duygusal etki.
+6. Ritim, görsel üretilebilirlik ve biçim.
+7. Eksen rotasyonu.
 
-Rotasyon ve rastgelelik araçları yaratıcılığın yerine geçmez. Dekor veya şehir değişikliği tek başına çeşitlilik değildir. Gündelik hayat mekânları laboratuvar/teknik tesislerle eşit derecede geçerlidir. Modelin kendi ürettiği fikirlerin olasılığını puanlaması kalite ölçütü değildir.
+Mekanizma kataloğu teknoloji/cihaz dışı olasılıkları görünür kılar; kategori kotası yaratıcı kararı ezmez. Dekor, şehir, meslek veya nesne değişikliği tek başına çeşitlilik değildir. Finalde somut sonuç tercih edilir; açıklayıcı aforizma varsayılan değildir.
 
 ## Denetim
 
-Yazım sonrası hem `python3 araclar/denetim.py hikayeler/<dosya>.md --yaz` hem de `python3 araclar/kalip_kontrol.py hikayeler/<dosya>.md` çalıştırılır. Otomatik kontroller editoryal değerlendirmenin yerine geçmez.
+Yazım sonrası hem `python3 araclar/denetim.py hikayeler/<dosya>.md --yaz` hem de `python3 araclar/kalip_kontrol.py hikayeler/<dosya>.md` çalıştırılır. Otomatik kontroller editoryal değerlendirmenin yerine geçmez. Kuralın tetikleyicisi, final eylemi ve gerçekleşen sonuç arasındaki mantık eşleşmesi ayrıca editoryal olarak kontrol edilir.
