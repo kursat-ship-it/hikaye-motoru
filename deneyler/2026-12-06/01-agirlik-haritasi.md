@@ -7,8 +7,8 @@ sapma: Bir hayvan kadastro paftasının üzerine yattığında, ağırlığı ha
 eksenler: {sapma_turu: fizik, ton: sicak, yapi: gozlemci, zaman: alternatif-gecmis, olcek: toplumsal, final: duygusal-ters-kose, duygu: aci-tebessum, yerel_doku: arka-plan, hook: normal-ama-yanlis}
 konusmacilar: [ANLATICI]
 denetim_yoksay: []
-kelime: 126
-tahmini_sure: 75
+kelime: 109
+tahmini_sure: 63
 ---
 
 ## Beat 1
