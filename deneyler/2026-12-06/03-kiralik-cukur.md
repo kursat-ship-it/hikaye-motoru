@@ -7,8 +7,8 @@ sapma: Bir yol çukuru kiralandığında, kiralayan kişinin geçtiği süre boy
 eksenler: {sapma_turu: toplumsal-sozlesme, ton: ironik, yapi: diyalog, zaman: yakin-gelecek-tr, olcek: iki-kisi, final: ahlaki-ikilem, duygu: ofke-caresizlik, yerel_doku: arka-plan, hook: soru}
 konusmacilar: [ANLATICI, ECE, BABA]
 denetim_yoksay: []
-kelime: 130
-tahmini_sure: 76
+kelime: 88
+tahmini_sure: 56
 ---
 
 ## Beat 1
