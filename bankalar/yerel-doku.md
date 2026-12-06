@@ -1,0 +1,31 @@
+# Yerel doku (başlangıç havuzu)
+
+Bu liste zorunlu değil, yalnızca başlangıç havuzudur. Motor kendi araştırmasıyla genişletir.
+Yerel doku bir eksendir (`yok`, `arka-plan`, `tasiyici`), her hikayede kullanılmaz.
+Aynı öğe son 5 hikayede tekrar etmez. Turistik dekor (lokum, nargile, kebap) ve karikatür tipler kullanılmaz.
+
+## Kurumlar ve sistemler
+
+e-Devlet, MERNİS ve nüfus kaydı, muhtarlık, apartman yönetimi ve karar defteri, noter, SGK ve hizmet dökümü, e-Nabız, tapu kadastro, belediye ve zabıta, askerlik şubesi, icra dairesi, vergi dairesi, CİMER başvurusu, HGS/OGS, PTT
+
+## Ritüeller
+
+Taziye evi, helallik, bayram ziyareti, kına gecesi, cenaze ve sela, asker uğurlama, kız isteme, mevlit, sünnet düğünü, misafirlik, komşuya tabak geri verme, hacca uğurlama
+
+## Mekanlar
+
+Kıraathane, pazar yeri, devlet hastanesi koridoru ve sıra ekranı, otogar ve gece molası, site güvenlik kulübesi, apartman boşluğu, çift kapılı eski asansör, bakkal, berber, köy meydanı, mezarlık, okul bahçesi
+
+## Sosyal dinamikler
+
+"El âlem ne der", aile WhatsApp grubu, torpil ve "bir tanıdık", veresiye defteri, kiracı ile ev sahibi, altın günü, misafir odası, öğrenci evi, gurbetçilik, mahalle baskısı
+
+## Folklor ve inanç
+
+Nazar, kısmet, alın yazısı, rüya tabiri, kurşun döktürme, kahve falı, dilek ağacı ve adak bezi, Hızır, karabasan, muska
+
+## Kuşak ve hafıza
+
+Deprem çantası refleksi, enflasyon ve etiket kaygısı, taşradan büyükşehre göç, 90'lar ve 2000'ler nesneleri, gurbetçi dönüşü
+
+Kolektif travmalar (deprem, göç, ekonomik kriz) doğrudan sömürülmez. Yarattıkları gündelik refleksler işlenir.
