@@ -1,12 +1,13 @@
 # 4 · İskelet
 
-**Girdi:** seçilen konsept ve eksenler, `kurallar/yazim.md`.
+**Girdi:** seçilen fikir ve eksenler, `kurallar/yazim.md`, `kurallar/varsayilan.md`.
 
-1. **3 hook** yaz. Üçü de farklı hook türünden olur. En az biri "normal görünen ama yanlış cümle" ya da imkansız olmayan bir açılış olur.
-2. **2–3 final** yaz. Farklı final türlerinden olur. Hiçbiri vaaz ya da açıklama finali olmaz.
-3. **Beat listesi** çıkar (6–10 beat): her beat'te açılan ve kapanan merak boşluğu, kısa sahne fikri.
-4. Ahlaki ikilem varsa test et: izleyici aynı seçimi yapabilir mi?
+1. `rotasyon.py --hook` çalıştır: son 5 hikayede kullanılmamış hook türlerinden 3'ünü kod çeker.
+2. Her tür için bir hook cümlesi yaz. Varsayılanı adlandır ve kullanma.
+3. 3. aşamada seçilen final türü içinde 2 farklı final cümlesi yaz. Hiçbiri vaaz, özet ya da açıklama değil.
+4. Kısa beat listesi çıkar: her beat tek satır. Beat sayısı hikayenin gerektirdiği kadar.
+5. Ahlaki ikilem varsa test et: izleyici aynı seçimi yapabilir mi?
 
-**Kürşat'a sunum:** hook'lar, finaller, beat listesi. Kürşat bir hook ve bir final seçer, beat listesine not düşebilir.
+**Kürşat'a sunum:** numaralı hook'lar (sıra kodla), numaralı finaller, tek satırlık beat listesi. Kürşat bir hook ve bir final seçer, beat listesine not düşebilir. Yanıt örneği: `h2 f1`.
 
-**Kayıt:** `hafiza/secimler.jsonl`, `asama: "iskelet"`.
+**Kayıt:** `aktif-tur.json` → `iskelet`, `eksenler.hook`, `asama: 5`. `secimler.jsonl` → `asama: "iskelet"`. Commit.

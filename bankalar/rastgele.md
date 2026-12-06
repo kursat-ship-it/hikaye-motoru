@@ -1,0 +1,301 @@
+# Rastgele havuz
+
+`python3 araclar/rotasyon.py --zar` her başlıktan `secrets.choice` ile bir madde çeker.
+Son 30 hikayede çekilmiş maddeler havuzdan çıkar. Model bu dosyadan kendisi seçmez.
+Yalnızca `## ` başlıkları altındaki `- ` maddeleri okunur. Havuz tükendikçe genişletilir.
+
+## alan
+- arıcılık
+- asansör bakımı
+- ayakkabı tamiri
+- balıkçılık
+- banka şubesi
+- baraj işletmesi
+- belediye otobüsü
+- benzin istasyonu
+- berberlik
+- bilirkişilik
+- bina yönetimi
+- biyopsi laboratuvarı
+- bostan tarımı
+- boya badana
+- çağrı merkezi
+- çamaşırhane
+- çay toplama
+- çiftçi kooperatifi
+- çilingirlik
+- çöp toplama
+- dalgıçlık
+- demiryolu makasçılığı
+- denizcilik
+- deprem ölçüm istasyonu
+- dershane
+- dilbilim
+- dişçilik
+- doğum hastanesi
+- dokumacılık
+- düğün salonu
+- eczacılık
+- ehliyet sınavı
+- elektrik dağıtımı
+- emlakçılık
+- eskicilik
+- falcılık
+- fırıncılık
+- fotoğrafçılık
+- gaz dağıtımı
+- gece bekçiliği
+- gümrük
+- güvenlik görevliliği
+- hal (sebze meyve)
+- hayvan barınağı
+- hemşirelik
+- hostes ve kabin
+- huzurevi
+- ilaç deneyleri
+- inşaat iskelesi
+- işaret dili tercümanlığı
+- itfaiye
+- kadastro ölçümü
+- kalorifer kazanı
+- kargo dağıtımı
+- kasaplık
+- kayıp eşya bürosu
+- kreş
+- kuaförlük
+- kuyumculuk
+- kütüphane
+- lojistik deposu
+- maden ocağı
+- marangozluk
+- matbaa
+- mezarlık işletmesi
+- meteoroloji
+- mobilya montajı
+- morg
+- muhasebe
+- müzecilik
+- nalbur
+- nöbetçi eczane
+- otel resepsiyonu
+- otopark
+- oyuncakçılık
+- organ nakli koordinasyonu
+- orman yangını gözetleme
+- pazarcılık
+- posta dağıtımı
+- psikolojik danışmanlık
+- radyo yayıncılığı
+- restorasyon
+- rehberlik (turist)
+- saatçilik
+- seçim sandık görevliliği
+- sigortacılık
+- simitçilik
+- sokak hayvanı besleme
+- spor salonu
+- su sayacı okuma
+- sürücü kursu
+- şehir planlama
+- taksicilik
+- tamirhane
+- tapu memurluğu
+- terzilik
+- tercümanlık
+- tohum bankası
+- trafik ışıkları
+- tren gar şefliği
+- tuz gölü
+- uçak bakım hangarı
+- ütücülük
+- veterinerlik
+- vinç operatörlüğü
+- yapay döllenme kliniği
+- yaşlı bakımı
+- yazıcı tamiri
+- yol bakım
+- yorgancılık
+- zabıta
+
+## kisit
+- hikaye tek bir odada geçer
+- hiçbir teknoloji adı geçmez
+- hikaye yalnızca sesler üzerinden anlatılır
+- hikaye tek bir gece içinde geçer
+- hikaye bir bekleme salonunda geçer
+- ana karakter hiç konuşmaz
+- hikaye bir nesnenin el değiştirmesiyle ilerler
+- hikaye geriye doğru anlatılır
+- hikayede hiç kötü niyetli kimse yoktur
+- sapma yalnızca bir kişiyi etkiler
+- sapma herkesi etkiler, ama hikaye tek kişidedir
+- hikaye bir form doldururken geçer
+- hikaye bir yolculuk sırasında geçer
+- hikayede yalnızca iki yaşlı karakter var
+- hikayede bir çocuk var ama anlatıcı o değil
+- final sözsüzdür (son beat'te metin yok ya da tek kelime)
+- hikaye bir telefon görüşmesidir
+- hikaye bir sıra beklerken geçer
+- karakter sapmadan memnundur
+- hikaye bir sabah rutini içinde geçer
+- hikaye bir kutlama sırasında geçer
+- hikaye bir taşınma günü geçer
+- hikayede hiç ekran yoktur
+- sapma yasal ve herkes onu normal buluyor
+- karakter sapmayı ilk kez öğreniyor
+- karakter sapmayı en iyi bilen kişi
+- hikaye bir mesai devri sırasında geçer
+- hikayede hiç isim geçmez
+- hikaye bir hayvanın etrafında döner
+- hikaye bir yemek hazırlanırken geçer
+- hikaye bir arıza ihbarıyla başlar
+- hikaye hava durumuyla iç içe ilerler
+- hikaye iki kuşak arasındadır
+- hikaye bir iade işlemidir
+- hikaye bir sınav sırasında geçer
+- hikayede para hiç konuşulmaz
+- hikayede herkes nazik
+- sapma bir kayıt hatasından doğar
+- hikaye bir bekleme odasındaki konuşmadır
+- hikaye bir mektup ya da sesli mesajdır
+
+## duyu
+- ses
+- koku
+- dokunma
+- tat
+- sıcaklık
+- ağırlık
+- ışık
+- denge
+
+## fiil
+- kiralamak
+- bağışlamak
+- miras bırakmak
+- rehin vermek
+- takas etmek
+- ödünç almak
+- sigortalatmak
+- iade etmek
+- noter onayından geçirmek
+- açık artırmaya çıkarmak
+- vergilendirmek
+- karneyle dağıtmak
+- tamir ettirmek
+- emanet etmek
+- geri çağırmak
+- taksitlendirmek
+- kayda geçirmek
+- satın almak
+- devretmek
+- yeniden paketlemek
+- abonelikle almak
+- piyango ile dağıtmak
+- tahliye etmek
+- nöbetleşe kullanmak
+
+## il
+- Adana
+- Adıyaman
+- Afyonkarahisar
+- Ağrı
+- Aksaray
+- Amasya
+- Ankara
+- Antalya
+- Ardahan
+- Artvin
+- Aydın
+- Balıkesir
+- Bartın
+- Batman
+- Bayburt
+- Bilecik
+- Bingöl
+- Bitlis
+- Bolu
+- Burdur
+- Bursa
+- Çanakkale
+- Çankırı
+- Çorum
+- Denizli
+- Diyarbakır
+- Düzce
+- Edirne
+- Elazığ
+- Erzincan
+- Erzurum
+- Eskişehir
+- Gaziantep
+- Giresun
+- Gümüşhane
+- Hakkari
+- Hatay
+- Iğdır
+- Isparta
+- İstanbul
+- İzmir
+- Kahramanmaraş
+- Karabük
+- Karaman
+- Kars
+- Kastamonu
+- Kayseri
+- Kırıkkale
+- Kırklareli
+- Kırşehir
+- Kilis
+- Kocaeli
+- Konya
+- Kütahya
+- Malatya
+- Manisa
+- Mardin
+- Mersin
+- Muğla
+- Muş
+- Nevşehir
+- Niğde
+- Ordu
+- Osmaniye
+- Rize
+- Sakarya
+- Samsun
+- Siirt
+- Sinop
+- Sivas
+- Şanlıurfa
+- Şırnak
+- Tekirdağ
+- Tokat
+- Trabzon
+- Tunceli
+- Uşak
+- Van
+- Yalova
+- Yozgat
+- Zonguldak
+
+## yontem
+- fotokopi ve faks
+- termal fiş yazıcısı
+- eski CRT ekran
+- LED kayan yazı
+- gazete baskısı
+- röntgen filmi
+- güvenlik kamerası kaydı
+- dijital saat ekranı
+- matbaa harfi ve mürekkep
+- cetvel ve teknik çizim
+- harita ve kadastro paftası
+- tükenmez kalem karalaması
+- kırpılmış kağıt kolaj
+- serigrafi afiş
+- bilgisayar terminali
+- uydu görüntüsü
+- spektrogram ve ses dalgası
+- sayaç ve gösterge
+- ışıklı tabela
+- su lekeli fotoğraf

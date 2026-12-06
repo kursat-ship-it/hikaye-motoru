@@ -1,13 +1,13 @@
 # 1 · Tohum avı
 
-**Girdi:** `hafiza/hikayeler.jsonl`, `bankalar/kaynak-kategorileri.md`, `python3 araclar/rotasyon.py` çıktısı.
+**Girdi:** `aktif-tur.json` (zar), `rotasyon.py` çıktısı, `bankalar/kaynak-kategorileri.md`, `kurallar/varsayilan.md`.
 
-1. Rotasyon çıktısına bak. Son turlarda az kullanılan kaynak kategorilerini seç (en az 4 farklı kategori).
-2. Her kategoride web araması yap ve gerçek bir kayıt bul. Uydurma yok: her tohumun kaynağı bir bağlantıdır.
-3. 10–15 ham tohum çıkar. Her tohum: kategori, tek satırlık gerçek, kaynak bağlantısı, "Ya ... olsaydı?" sorusu.
-4. Tohumlarda aşınmış trop varsa (`kurallar/trop-kaydirma.md`) işaretle.
+1. Varsayılanı adlandır: bu turda akla ilk gelecek tohum türü ne?
+2. Kategori seç: `zar-alan` zorunlu, kalanlar `rotasyon.py` çıktısında az kullanılmış kategorilerden. En az 4 farklı kategori.
+3. Her kategoride web araması yap. Bulunan sayfayı aç ve oku. Arama özetine ya da hafızaya dayanan tohum sunulmaz. Açılamayan sayfa tohum olmaz.
+4. 6 tohum çıkar. Her tohum: kategori, tek satırlık gerçek, kaynak bağlantısı, "Ya ... olsaydı?" sorusu.
 5. Son 20 hikayenin tohumuna fazla benzeyenleri ele.
 
-**Kürşat'a sunum:** numaralı liste, her tohum en fazla iki satır. Kürşat bir (ya da iki) tohum seçer.
+**Kürşat'a sunum:** sıra `rotasyon.py --karistir 6` ile. Her tohum en fazla iki satır. Kürşat bir tohum seçer.
 
-**Kayıt:** sunulanlar ve seçilen `hafiza/secimler.jsonl` dosyasına `asama: "tohum"` ile yazılır.
+**Kayıt:** `aktif-tur.json` → `tohum`, `asama: 2`. `secimler.jsonl` → `asama: "tohum"`. Commit.

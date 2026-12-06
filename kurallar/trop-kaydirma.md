@@ -6,12 +6,12 @@ Aşınmış troplar yasaklanmaz, açısı kaydırılır. Yasak olan çözüm yol
 
 Hafıza silme, sosyal puan sistemi, yapay zeka sevgili, ölünün dijital klonu, simülasyonda uyanış, dijital cennet, klonlama, zaman döngüsü, yapay zekanın insanlığa karşı ayaklanması.
 
-Bunlardan biri fikre girerse en az bir kaydırma zorunludur:
+Bunlardan biri fikre girerse en az bir kaydırma zorunludur. Kaydırma türleri:
 
-- **Fiil kaydırma:** silmek yerine kiralamak, bağışlamak, miras bırakmak, rehin vermek.
-- **Sahip kaydırma:** sistemi devlet ya da şirket değil komşular, aile, apartman yönetimi işletir.
-- **Yön kaydırma:** karakter sistemden kaçmak değil, içinde kalmak ister.
-- **Ölçek kaydırma:** toplumsal sistem tek bir ev ya da tek bir ilişki içine sıkışır.
+- **Fiil kaydırma:** trop üzerindeki eylem değişir. Fiili kod çeker (`rotasyon.py --zar` çıktısındaki `fiil`), model seçmez.
+- **Sahip kaydırma:** sistemi kim işletiyor, değişir.
+- **Yön kaydırma:** karakterin sisteme karşı isteği tersine döner.
+- **Ölçek kaydırma:** sistemin büyüklüğü değişir.
 
 ## Yasaklı çözüm yolları
 
