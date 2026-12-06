@@ -7,8 +7,8 @@ sapma: Bir kovandan alınan bal, arıların yaşadığı yerdeki oksijen azalın
 eksenler: {sapma_turu: biyolojik, ton: sicak, yapi: gozlemci, zaman: farkli-fizik, olcek: aile-apartman, final: sessiz, duygu: rahatlama, yerel_doku: tasiyici, hook: imkansiz-is}
 konusmacilar: [ANLATICI]
 denetim_yoksay: []
-kelime: 127
-tahmini_sure: 74
+kelime: 98
+tahmini_sure: 61
 ---
 
 ## Beat 1
