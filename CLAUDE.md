@@ -7,7 +7,7 @@ Bu repo, Instagram Reels için seslendirilecek, yaklaşık 90 saniyelik özgün 
 - "devam": `aktif-tur.json` içindeki aşamadan devam et.
 
 ## Her turun başında
-1. İlgili aşamanın kurallarını oku: `cekirdek.md`, `hikaye-tasarimi.md`, `kural-nedensellik-karti.md`, `yazim.md`, `denetim.md`, `platform.md`, `varsayilan.md`, `trop-kaydirma.md`, `klise-sozlugu.md`.
+1. İlgili aşamanın kurallarını oku: `cekirdek.md`, `hikaye-tasarimi.md`, `mekanizma-katalogu.md`, `kural-nedensellik-karti.md`, `yazim.md`, `denetim.md`, `platform.md`, `varsayilan.md`, `trop-kaydirma.md`, `klise-sozlugu.md`.
 2. `python3 araclar/rotasyon.py` çalıştır. Hafızayı yalnızca tekrar uyarısı olarak kullan.
 3. Yeni turda `python3 araclar/rotasyon.py --zar --yaz` çalıştır. Çekilişler öneridir; hikâyenin insanî ve nedensel mantığıyla çatışıyorsa gerekçeli olarak değiştir.
 4. `hafiza/SEMA.md` şemalarına uy.
@@ -42,7 +42,7 @@ Her aşamanın sonunda `aktif-tur.json` güncellenir, seçim `secimler.jsonl` do
 | `2, ama …` | 2 numarayı nota göre değiştir |
 
 ## Kalite önceliği
-1. Tek ve anlaşılır spekülatif kural; mekanizma, sınır ve gözlenebilir sonuç.
+1. Tek ve anlaşılır spekülatif kural; mekanizma, tetikleyici, sınır ve gözlenebilir sonuç.
 2. Karakterin somut isteği, kişisel nedeni ve karşısındaki gerçek direnç.
 3. Sahne içinde zorlaşan seçim, bedel ve neden-sonuç zinciri.
 4. Duygusal etki, doğal Türkçe ve tek dinleyişte anlaşılma.
@@ -56,6 +56,9 @@ Bir alt madde üstteki kaliteyi bozuyorsa alt maddeyi gevşet. Eksen çeşitlili
 - Gerçek bilgi ile kurgu varsayımı birbirine karıştırılmaz.
 - Gerçek kişi ve parti adı yok. Güvenlik: `kurallar/platform.md`.
 - Laboratuvar, uzman, gece vardiyası, kayıp yakını, klavye başında karar ve benzeri unsurlar varsayılan hikâye kalıbı değildir. Gündelik hayat, aile, ilişki, iş, borç, bakım, komşuluk ve kamusal hizmetler eşit derecede geçerli sahnelerdir.
+- Teknoloji/cihaz ve biyometrik ölçüm fikirleri varsayılan değildir. Fikir keşfinde mekanizma aileleri çeşitlendirilir; nesne değişikliği tek başına özgünlük sayılmaz.
+- Finalde tema/duygu açıklayan aforizma yerine somut eylem, diyalog veya duyusal sonuç tercih edilir.
+- Kuralın final eylemiyle tetikleyici ve sonuç eşleşmesi yayın öncesi zorunlu editoryal kontroldür.
 - "Sapma" sözcüğünü hikâye içinde teknik etiket gibi kullanma; kuralı doğal Türkçeyle anlat.
 - Motor yalnızca hikâye metni ve sahne notu üretir. Caption, ilk kare yazısı ve yorum sorusu kapsam dışı.
 - Yanıtlar Türkçe.
