@@ -1,36 +1,26 @@
 # Yerel doku (başlangıç havuzu)
 
-Bu liste zorunlu değil, yalnızca başlangıç havuzudur. Motor kendi araştırmasıyla genişletir.
-Yerel doku bir eksendir (`yok`, `arka-plan`, `tasiyici`), her hikayede kullanılmaz.
-Aynı öğe son 5 hikayede tekrar etmez. Yerel doku kullanılıyorsa yer `rotasyon.py --zar` çıktısındaki `il` ile başlar ve `kurallar/varsayilan.md` içindeki yerel doku ilkesine uyar.
+Bu liste zorunlu değil, yalnızca başlangıç havuzudur. Yerel doku bir hikâyenin dekoru olarak eklenmez; karakterin eylemini, seçimini veya bedelini etkiliyorsa kullanılır.
+Her hikâyede şehir adı, Anadolu referansı veya yerel motif bulunması gerekmez. Gündelik ve evrensel mekânlar da aynı derecede geçerlidir.
+Aynı öğe son 5 hikâyede tekrar etmez. Yerel doku kullanılıyorsa doğal biçimde hikâyeye bağlanır; zar çıktısındaki il veya kurum zorunlu değildir.
 Dini pratikler arka planda olabilir, spekülatif sapmanın nesnesi ya da hedefi olamaz (`kurallar/platform.md`).
 
-## Kurumlar ve sistemler
+## Ev ve gündelik hayat
+Apartman mutfağı, balkon, ortak çamaşır odası, evde bakım, taşınma kolileri, buzdolabı notu, aidat panosu, ev arkadaşı, aile WhatsApp grubu, komşuya bırakılan anahtar, veresiye defteri.
 
-e-Devlet, MERNİS ve nüfus kaydı, muhtarlık, apartman yönetimi ve karar defteri, noter, SGK ve hizmet dökümü, e-Nabız, tapu kadastro, belediye ve zabıta, askerlik şubesi, icra dairesi, vergi dairesi, CİMER başvurusu, HGS/OGS, PTT
+## Kamusal hizmet ve bekleme
+Muhtarlık, noter, nüfus kaydı, belediye veznesi, devlet hastanesi koridoru ve sıra ekranı, PTT, otogar, toplu taşıma, okul kapısı, belediye otobüsü durağı, apartman yönetimi.
 
-## Ritüeller
+## İş ve geçim
+Pazar yeri, bakkal, berber, küçük atölye, kuryenin teslimat rotası, vardiya değişimi, esnaf defteri, kira pazarlığı, depozito, ikinci el eşya, servis bekleme alanı.
 
-Taziye evi, helallik, bayram ziyareti, kına gecesi, asker uğurlama, kız isteme, sünnet düğünü, misafirlik, komşuya tabak geri verme
-
-Yalnızca arka plan (sapmanın nesnesi olamaz): cenaze ve sela, mevlit, hacca uğurlama
-
-## Mekanlar
-
-Kıraathane, pazar yeri, devlet hastanesi koridoru ve sıra ekranı, otogar ve gece molası, site güvenlik kulübesi, apartman boşluğu, çift kapılı eski asansör, bakkal, berber, köy meydanı, okul bahçesi
-
-## Sosyal dinamikler
-
-"El âlem ne der", aile WhatsApp grubu, torpil ve "bir tanıdık", veresiye defteri, kiracı ile ev sahibi, altın günü, misafir odası, öğrenci evi, gurbetçilik, mahalle baskısı
+## İlişkiler ve topluluk
+Taziye evi, bayram ziyareti, asker uğurlama, misafirlik, altın günü, öğrenci evi, gurbetçi dönüşü, aile içi bakım, komşuluk, apartman toplantısı.
 
 ## Halk inanışları
-
-Nazar, kısmet, alın yazısı, rüya tabiri, kurşun döktürme, kahve falı, dilek ağacı, karabasan
-
-Yalnızca arka plan: Hızır, muska
+Nazar, kısmet, alın yazısı, rüya tabiri, kurşun döktürme, kahve falı, dilek ağacı, karabasan. Yalnızca arka plan olarak kullan; inançları gerçek dışı güçlerin hedefi hâline getirme.
 
 ## Kuşak ve hafıza
+Deprem çantası refleksi, etiket/fiyat kaygısı, taşradan büyükşehre göç, 90'lar ve 2000'ler nesneleri, gurbetçi dönüşü. Kolektif travmalar sömürülmez; yarattıkları gündelik refleksler işlenir.
 
-Deprem çantası refleksi, enflasyon ve etiket kaygısı, taşradan büyükşehre göç, 90'lar ve 2000'ler nesneleri, gurbetçi dönüşü
-
-Kolektif travmalar sömürülmez. Yarattıkları gündelik refleksler işlenir.
+**Not:** Bu havuz bir zorunluluk listesi değildir. Hikâyenin ihtiyacı başka bir yer, sınıf, meslek veya mekân gerektiriyorsa onu araştır ve kullan.
