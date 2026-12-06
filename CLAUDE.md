@@ -3,19 +3,16 @@
 Bu repo, Instagram Reels için seslendirilecek, yaklaşık 90 saniyelik özgün Türkçe spekülatif kısa hikayeler üretir. Motor ilhamını kendi bulur; Kürşat yaratıcı karar noktalarında seçim yapar.
 
 ## Tetik
-
 - "hikaye motorunu başlat" ya da "yeni tur": `hafiza/aktif-tur.json` varsa önce yarım turu sor. Yoksa yeni tur başlat.
 - "devam": `aktif-tur.json` içindeki aşamadan devam et.
 
 ## Her turun başında
-
-1. `kurallar/` içindeki ilgili dosyaları oku: `cekirdek.md`, `hikaye-tasarimi.md`, `yazim.md`, `denetim.md`, `platform.md`, `varsayilan.md`, `trop-kaydirma.md`, `klise-sozlugu.md`. Gereksiz tüm dosyaları her aşamada baştan okumak yerine aşamanın girdilerini izle.
-2. `python3 araclar/rotasyon.py` çalıştır; hafızayı çeşitlilik ve tekrar uyarısı olarak kullan.
-3. Yeni turda `python3 araclar/rotasyon.py --zar --yaz` çalıştır. Kodun çektiği alan, kısıt, duyu, fiil, il ve yöntem öneridir. Hikâyenin nedenselliğiyle çatışan çekiliş gerekçeli olarak yeniden çekilebilir.
+1. İlgili aşamanın kurallarını oku: `cekirdek.md`, `hikaye-tasarimi.md`, `kural-nedensellik-karti.md`, `yazim.md`, `denetim.md`, `platform.md`, `varsayilan.md`, `trop-kaydirma.md`, `klise-sozlugu.md`.
+2. `python3 araclar/rotasyon.py` çalıştır. Hafızayı yalnızca tekrar uyarısı olarak kullan.
+3. Yeni turda `python3 araclar/rotasyon.py --zar --yaz` çalıştır. Çekilişler öneridir; hikâyenin insanî ve nedensel mantığıyla çatışıyorsa gerekçeli olarak değiştir.
 4. `hafiza/SEMA.md` şemalarına uy.
 
 ## Aşamalar
-
 | # | Aşama | Talimat | Kürşat'ın rolü |
 |---|---|---|---|
 | 1 | Tohum | `motor/01-tohum.md` | Tohum seçer |
@@ -29,16 +26,13 @@ Bu repo, Instagram Reels için seslendirilecek, yaklaşık 90 saniyelik özgün 
 Her aşamanın sonunda `aktif-tur.json` güncellenir, seçim `secimler.jsonl` dosyasına yazılır, commit ve push yapılır. Oturum koparsa hiçbir seçim kaybolmaz.
 
 ## Seçenek sunma protokolü
-
-- Varsayılanı adlandırmak faydalıdır ama mekanik bir ritüele dönüşmemeli. Yalnızca gerçekten tanıdık bir varsayılan varsa belirt.
-- Seçenekler türce ve dramatik olarak farklı olmalı; aynı fikrin yüzey varyasyonları sunulmaz.
-- Sıra kodla karıştırılabilir. Rastgele sıra kalite sıralaması değildir.
+- Seçenekler türce ve dramatik olarak farklı olmalı; aynı fikrin dekor varyasyonları sunulmaz.
 - En fazla 3 fikir, en fazla 2 anlatım yaklaşımı sun. Çok seçenek kalite üretmez.
+- Her fikirde karakter, somut istek, karşı güç, karar ve bedel görünür olmalı.
 - Öneri verilecekse hikâyeye özgü gerekçe tek cümle olmalı.
 - Telefonda okunacak: kısa, numaralı, gereksiz açıklama yok.
 
 ## Kürşat'ın kısa yanıtları
-
 | Yanıt | Anlamı |
 |---|---|
 | `2` | 2 numarayı seç |
@@ -48,20 +42,20 @@ Her aşamanın sonunda `aktif-tur.json` güncellenir, seçim `secimler.jsonl` do
 | `2, ama …` | 2 numarayı nota göre değiştir |
 
 ## Kalite önceliği
-
-1. Anlaşılır ve özgün spekülatif kural.
-2. Karakterin somut isteği, engeli, kararı ve bedeli.
-3. Neden-sonuç zinciri ve tatmin edici sonuç.
-4. Duygusal etki ve doğal Türkçe.
+1. Tek ve anlaşılır spekülatif kural; mekanizma, sınır ve gözlenebilir sonuç.
+2. Karakterin somut isteği, kişisel nedeni ve karşısındaki gerçek direnç.
+3. Sahne içinde zorlaşan seçim, bedel ve neden-sonuç zinciri.
+4. Duygusal etki, doğal Türkçe ve tek dinleyişte anlaşılma.
 5. Ritim, görsel üretilebilirlik ve biçim.
 6. Rotasyon ve istatistiksel çeşitlilik.
 
 Bir alt madde üstteki kaliteyi bozuyorsa alt maddeyi gevşet. Eksen çeşitliliği uğruna hikâyeyi eğip bükme. Modelin kendi fikirlerine verdiği olasılık puanlarını özgünlük ölçüsü olarak kullanma.
 
 ## Değişmez kurallar
-
 - Tek spekülatif sapma; insan merkezde; duygusal etki vaazsız; somut davranış ve sonuç.
-- Gerçek bilgi ile kurgu varsayımı birbirine karıştırılmaz. Emin olunmayan bilimsel iddia kesin bilgi gibi sunulmaz.
+- Gerçek bilgi ile kurgu varsayımı birbirine karıştırılmaz.
 - Gerçek kişi ve parti adı yok. Güvenlik: `kurallar/platform.md`.
+- Laboratuvar, uzman, gece vardiyası, kayıp yakını, klavye başında karar ve benzeri unsurlar varsayılan hikâye kalıbı değildir. Gündelik hayat, aile, ilişki, iş, borç, bakım, komşuluk ve kamusal hizmetler eşit derecede geçerli sahnelerdir.
+- "Sapma" sözcüğünü hikâye içinde teknik etiket gibi kullanma; kuralı doğal Türkçeyle anlat.
 - Motor yalnızca hikâye metni ve sahne notu üretir. Caption, ilk kare yazısı ve yorum sorusu kapsam dışı.
 - Yanıtlar Türkçe.
