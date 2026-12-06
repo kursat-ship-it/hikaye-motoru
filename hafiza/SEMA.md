@@ -34,8 +34,10 @@ Onaylanan her hikaye için bir satır (7. aşamada yazılır).
 | tohum_kategori, tohum, kaynak | Tohum ve bağlantısı |
 | zar | Kodun çektiği alan, kısıt, duyu, fiil, il, yöntem |
 | sapma | Tek spekülatif kural, tek cümle |
+| mekanizma_ailesi | `kurallar/mekanizma-katalogu.md` içindeki aile veya "diger" |
 | mekanizma | Sapmanın hikayede nasıl işlediği, serbest metin |
 | sinir | Kuralın çalışmadığı veya kapsamadığı durum, serbest metin |
+| tetikleyici | Kuralı çalıştıran gözlenebilir koşullar |
 | istek | Karakterin somut isteği |
 | engel | İsteğin önündeki somut engel |
 | secim | Karakterin yaptığı karar veya eylem |
@@ -51,6 +53,8 @@ Onaylanan her hikaye için bir satır (7. aşamada yazılır).
 | denetim_tur, kalan_uyarilar | Denetim sayısı ve kalan uyarılar |
 | gercek_sure | TTS sonrası, sonradan doldurulur |
 | performans | Yayın sonrası, sonradan doldurulur: {"izlenme_suresi": , "begeni_erisim": , "gonderim_erisim": , "kaydetme": } |
+
+Eski kayıtlarda `mekanizma_ailesi` ve `tetikleyici` alanları bulunmayabilir. Eksik geçmiş verisini tahmin ederek doldurma; çeşitlilik karşılaştırmasında bu sınırlılığı belirt.
 
 ## secimler.jsonl
 
