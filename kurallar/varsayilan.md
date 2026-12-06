@@ -1,57 +1,37 @@
 # Varsayılanı fark et
 
-Akla ilk gelen seçenek, daha önce yapılmış her şeyin ortalamasıdır. Tanıdık geldiği için doğru gibi görünür; sorun da budur.
-Bu dosya her yaratıcı seçimde uygulanır: tohum, fikir, format, hook, final, sahne, karakter adı.
+Akla ilk gelen yaklaşım çoğu zaman tanıdık bir kalıptır. Bu dosyanın amacı her seçimde yapay bir ters köşe üretmek değil, tanıdık çözümlerin farkında olmaktır.
 
-## Kural
+## Kullanım
 
-1. **Varsayılanı adlandır.** Seçenek üretmeden önce tek satır yaz: "Burada varsayılan X." Bu satır seçeneklerle birlikte kayda geçer (`varsayilanlar` alanı).
-2. **X'i kullanma**, bu hikaye gerçekten istemiyorsa.
-3. **Zıt klişeye kaçma.** "Karanlık yerine aydınlık", "teknoloji yerine doğa", "kötü şirket yerine iyi şirket" ikinci en sık cevaptır.
-4. **Tuhaflık amaç değil.** Gerekçesi olmayan tuhaf seçim, güvenli seçim kadar boştur.
-5. **Gerekçe testi.** Her seçeneğin yanında tek cümlelik gerekçe olur ve gerekçe bu tohumdan, bu sapmadan ya da bu karakterden gelir, genel zevkten değil.
-6. **Başlangıç noktası dışarıdan gelir.** "En ilginç ne olur?" diye düşünerek başlama; bu düşünce her seferinde aynı yere varır. Başlangıcı tohum ve `rotasyon.py --zar` verir.
-
-## Yapıştırma testi
-
-Bir cümle, bir sahne ya da bir final değiştirilmeden başka bir hikayeye yapıştırılabiliyorsa fazla geneldir. Bu hikayeye ait bir ayrıntıyla yeniden yazılır.
+1. **Varsayılanı gerektiğinde adlandır.** Bir fikir veya anlatım biçimi bariz biçimde klişeye yaslanıyorsa varsayılanı belirt.
+2. **Otomatik olarak tersini seçme.** Karanlık yerine aydınlık, teknoloji yerine doğa veya kötü kurum yerine iyi kurum seçmek tek başına özgünlük değildir.
+3. **Tuhaflığı amaç hâline getirme.** Alışılmadık seçim, karakterin ihtiyacına ve hikâyenin nedenselliğine hizmet etmeli.
+4. **Gerekçe testi.** Bir seçeneğin gerekçesi bu tohumdan, bu kuraldan veya bu karakterden gelmeli; genel bir estetik tercihten değil.
+5. **Yapıştırma testi.** Bir cümle, sahne veya final başka bir hikâyeye değiştirilmeden taşınabiliyorsa fazla geneldir. Bu hikâyeye ait somut bir ayrıntıyla yeniden kur.
+6. **Hikâye kalitesi rotasyondan önce gelir.** Bir ekseni sırf az kullanılmış diye seçme. Rotasyon uyarıdır, yaratıcı karar değildir.
 
 ## Yerel doku
 
-- Yer, orada yaşayan birinin sıradan bir haftada bildiği şeylerle kurulur: otobüs durağındaki tabela, komşunun selamlaşması, bozuk olup kimsenin tamir etmediği şey.
-- Dışarıdan birinin ilk saydığı şeyler alınmaz: yöresel yemek, kostüm, ünlü manzara, abartılmış şive.
-- Çekilen il hakkında yeterli gündelik ayrıntı bilinmiyorsa daha az kullanılır. Boşluk ünlü şeylerle doldurulmaz.
+- Yer, orada yaşayan birinin sıradan bir haftada bildiği ayrıntılarla kurulur.
+- Yöresel yemek, kostüm, ünlü manzara veya abartılmış şive otomatik yerellik sayılmaz.
+- Şehir adı olayları veya karakterin hayatını etkilemiyorsa çıkar.
+- Gündelik ayrıntı bilinmiyorsa uydurma; daha az kullan.
 
 ## Karakter adları
 
-Adlar, o yerde o kuşaktan insanların gerçekten taşıdığı adlardan seçilir. Tek bir stoktan (hep eski, hep edebi, hep "anlamlı" adlar) gelmez. Ad bir mesaj taşımaz.
+Adlar karakterin kuşağına ve çevresine doğal uysun. İsim bir mesaj veya sembol taşımak zorunda değil.
 
-## Metindeki varsayılan izleri
+## Varsayılanın sık görülen izleri
 
-`klise-sozlugu.md` dışında, şu alışkanlıklar da varsayılanın izidir:
+- Alışkanlıkla üçlü sıralamalar ve slogan gibi ayna cümleler.
+- İşlevi olmayan saat, tarih ve sayılar.
+- Hikâyenin anlamını açıklayan, toparlayan son cümle.
+- Baştan sona aynı sakinlikte veya aynı ritimde ilerleyen anlatım.
+- Gerçekmiş gibi duran uydurma bilgi.
+- Küçük kasaba, sessiz zanaatkâr, tuhaf nesne ve şiirsel final bileşiminin refleks hâline gelmesi.
+- Form, tablo, harita, tutanak veya takvim gibi çerçevelerin yalnızca zekice göründüğü için kullanılması.
 
-- Üçlü sıralama: üç sıfat, üç örnek, üç eylem, alışkanlıkla.
-- Ayna cümleler: iki eş yarıdan kurulan slogan cümleleri.
-- Somut görünmek için konan saat, tarih ve sayılar. Sayı yalnızca dinleyicinin ona ihtiyacı varsa kullanılır.
-- Toparlayan, yükselten ya da fiyonk bağlayan son cümle. Hikaye bittiği yerde biter.
-- Baştan sona aynı ritimde ilerleyen uzun, eşit cümleler.
-- Gerçekmiş gibi duran uydurma bilgi. Tohumun gerçek dayanağı dışında gerçek iddiası yok.
+## Ana hamle hafızası
 
-## Kaçış da varsayılana dönüşür
-
-Bir kez işe yarayan kaçış, tekrar kullanılınca yeni güvenli seçim olur. Şunlara refleksle uzanılmaz:
-
-- Küçük bir kasaba, adı konmuş bir zanaatkar, sessiz bir tuhaf kural ve son cümlede tuhaf bir nesne.
-- Başka bir alandan ödünç alınan zekice çerçeve (form, tablo, harita, tutanak, takvim) her seferinde.
-- Hep aynı mesafede, hep aynı sakinlikte anlatıcı.
-- Kesin saatler ve tarihlerle açılış.
-- "Eski, analog, basılı" görünüm, konu istemediği halde.
-
-Her hikayenin **ana hamlesi** birkaç sade kelimeyle kaydedilir (`ana_hamle`, ör. "ikinci tekil talimat, sapmayı karakter seviyor, sessiz final"). Konu değil hamle yazılır.
-Seçenek sunmadan önce `python3 araclar/rotasyon.py --hamleler` ile son 10 hamleye bakılır. Bir seçenek ana hamlesini son hamlelerden biriyle paylaşıyorsa ya başka türden bir hamle seçilir ya da bu hikayenin neden onu gerektirdiği tek cümleyle yazılır.
-
-## Göstermeden önce üç soru
-
-1. Bu, başka bir hikayenin cevabı olabilir mi? Evetse fazla genel.
-2. Çoğu kişinin ilk yapacağı şey bu mu? Evetse kaydır.
-3. Bu seçimin burada neden uyduğunu, bu hikayeden bir gerçekle tek cümlede söyleyebiliyor muyum? Hayırsa gerekçesi yok.
+Her onaylanan hikâyenin **ana hamlesi** birkaç sade kelimeyle kaydedilir. Konu değil, anlatıdaki asıl hareket yazılır. Yeni fikirler son 10 hamleyle karşılaştırılır. Benzerlik varsa otomatik elemek yerine, aynı hamlenin neden bu hikâye için gerekli olduğu açıklanır.
