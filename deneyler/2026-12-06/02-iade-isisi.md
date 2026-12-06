@@ -7,12 +7,12 @@ sapma: Kütüphane kayıtlarında yanlışlıkla iade edilmemiş görünen her k
 eksenler: {sapma_turu: yasa-burokrasi, ton: huzunlu, yapi: belge-kayit, zaman: paralel-simdi, olcek: iki-kisi, final: anlam-kaymasi, duygu: ozlem, yerel_doku: yok, hook: itiraf}
 konusmacilar: [ANLATICI, GÖREVLİ, ADAM]
 denetim_yoksay: []
-kelime: 134
-tahmini_sure: 79
+kelime: 98
+tahmini_sure: 59
 ---
 
 ## Beat 1
-REPLİK: ANLATICI | Görevli, kitabı masaya koyunca elini geri çekti. Cilt sıcaktı. Kayıtta yüz on iki yıldır iade edilmemiş görünüyordu.
+REPLİK: ANLATICI | Görevli, kitabı masaya koyunca elini geri çekti. Cilt sıcaktı. Kayıtta yüz otuz iki yıldır iade edilmemiş görünüyordu.
 REPLİK: GÖREVLİ | Bunu siz mi getirdiniz?
 REPLİK: ADAM | Babamın evinden çıktı. Kimin aldığını bilmiyorum.
 REPLİK: ANLATICI | Adam kitabı uzatırken parmaklarını kapağından hemen ayıramadı.
