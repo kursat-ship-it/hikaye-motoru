@@ -1,6 +1,6 @@
 {
   "tur_id": "2026-12-06-b",
-  "asama": 1,
+  "asama": 2,
   "baslangic": "2026-12-06T14:18:00+03:00",
   "kural_surumu": "40b95c0",
   "zar": {
@@ -11,7 +11,12 @@
     "il": "Ardahan",
     "yontem": "tükenmez kalem karalaması"
   },
-  "tohum": {},
+  "tohum": {
+    "kategori": "haber",
+    "gercek": "Antalya'da seyyar satıcılar semt pazarlarının çevresindeki belediye kaldırımlarını 2.000–17.500 liraya birbirine devrediyor.",
+    "kaynak": "https://www.turkiyegazetesi.com.tr/gundem/seyyar-saticilar-kaldirimlari-satisa-cikardi-olayi-duyunca-sok-oldum-dalga-gecildigini-sandim-994293",
+    "soru": "Ya şehirde durduğun her metrekare birinden devralınmak zorunda olsaydı?"
+  },
   "fikir": {},
   "eksenler": {},
   "iskelet": {},
