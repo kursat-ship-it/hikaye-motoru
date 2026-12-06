@@ -7,8 +7,8 @@ sapma: Tohum bankasında LED panoda adı ışıkla beliren kişi, o tohumu dokun
 eksenler: {sapma_turu: toplumsal-sozlesme, ton: huzunlu, yapi: hibrit, zaman: paralel-simdi, olcek: aile-apartman, final: acik-uc, duygu: ozlem, yerel_doku: arka-plan, hook: diyalog-ortasi}
 konusmacilar: [ANLATICI, NİSAN, DEDE]
 denetim_yoksay: []
-kelime: 129
-tahmini_sure: 76
+kelime: 89
+tahmini_sure: 55
 ---
 
 ## Beat 1
