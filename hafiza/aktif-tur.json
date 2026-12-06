@@ -1,0 +1,24 @@
+{
+  "tur_id": "2026-12-06-a",
+  "asama": 2,
+  "baslangic": "2026-12-06T13:54:49+03:00",
+  "kural_surumu": "744becc",
+  "zar": {
+    "alan": "itfaiye",
+    "kisit": "hikaye bir arıza ihbarıyla başlar",
+    "duyu": "tat",
+    "fiil": "açık artırmaya çıkarmak",
+    "il": "Bursa",
+    "yontem": "fotokopi ve faks"
+  },
+  "tohum": {
+    "kategori": "meslek",
+    "gercek": "İzmir Kemeraltı'nın son deniz feneri ustası Yaşar Dağlı 51 yıl sonra işi bıraktı; deniz feneri talebi bitti, şimdi teraryum üretiyor.",
+    "kaynak": "https://www.cnnturk.com/video/turkiye/son-deniz-feneri-ustasiydi-pes-etti-898327",
+    "soru": "Ya karanlıkta yol gösteren hiçbir şeye ihtiyaç kalmasaydı?"
+  },
+  "fikir": {},
+  "eksenler": {},
+  "iskelet": {},
+  "dosya": ""
+}
