@@ -25,11 +25,15 @@ Metin kulak için yazılır. Öncelik doğal Türkçe, anlaşılır neden-sonuç
 ## Yapı ve dramatik mantık
 
 - Kural ilk birkaç cümlede sezilir; açıklama paragrafına dönüşmez.
+- İlk yirmi saniyede kural, karakterin eylemi ve kuralın gözlenebilir tepkisi üzerinden anlaşılır. Gereken açıklama tek kısa cümleyi aşmamalı; ardından yeniden sahneye dönülmeli.
+- "Bu sıradan bir X değildi", "Yeni nesil X böyle çalışıyordu" türü cihaz/kurum tanıtım kalıplarıyla paragraf açma.
 - Her beat bilgi vermeli, baskıyı artırmalı, karakteri açığa çıkarmalı, seçimi zorlaştırmalı veya sonucu göstermeli.
 - Omurga: istek → engel → baskı → seçim → sonuç.
-- Kuralın mekanizması, sınırı ve gözlenebilir sonucu belli olmalı. Gerçek dünyadaki olağan bir olgu spekülatif sapma gibi sunulmaz.
+- Kuralın mekanizması, tetikleyicisi, sınırı ve gözlenebilir sonucu belli olmalı. Finaldeki eylem tetikleyiciyi karşılamalı ve sonuç kuralın izin verdiği sonuç olmalı.
+- Gerçek dünyadaki olağan bir olgu spekülatif sapma gibi sunulmaz.
 - Ahlaki ikilem seçilirse iki seçenek de anlaşılır bir değere dayanmalı ve gerçek bedel taşımalı.
 - Final yeni bir gizem eklemek yerine kurulmuş olayın sonucunu göstermeli veya önceden verilmiş ayrıntıyı yeniden anlamlandırmalı.
+- Varsayılan final biçimi somut eylem, diyalog veya duyusal boşluktur. Temayı/duyguyu açıklayan aforizmayla bitirme.
 - Atmosfer, olayın yerini tutmaz. İşlevi olmayan mutfak, hava, eşya veya şehir ayrıntısı çıkarılır.
 - Yerel doku yalnızca hikâyenin eylemini veya karakterin hayatını etkiliyorsa kullanılır; şehir adı dekor olarak eklenmez.
 
