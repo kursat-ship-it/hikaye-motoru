@@ -1,6 +1,6 @@
 {
   "tur_id": "2026-12-06-b",
-  "asama": 3,
+  "asama": 4,
   "baslangic": "2026-12-06T14:18:00+03:00",
   "kural_surumu": "40b95c0",
   "zar": {
@@ -26,7 +26,14 @@
     "ana_hamle": "bir iade işlemi üzerinden tek kişinin jesti"
   },
   "eksenler": {
-    "sapma_turu": "biyolojik"
+    "sapma_turu": "biyolojik",
+    "ton": "dusundurucu",
+    "yapi": "gozlemci",
+    "zaman": "alternatif-gecmis",
+    "olcek": "toplumsal",
+    "final": "dongusel",
+    "duygu": "huzursuzluk",
+    "yerel_doku": "arka-plan"
   },
   "iskelet": {},
   "dosya": ""
