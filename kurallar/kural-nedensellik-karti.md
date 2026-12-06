@@ -16,7 +16,22 @@ Bu kart, fikir ile dramatik iskelet arasında doldurulur. Amaç form doldurmak d
 - **Sonuç:** Hemen ardından ne değişir?
 - **Gecikmeli sonuç:** Daha sonra hangi bedel ortaya çıkar?
 - **Karşı-olgusal:** Karakter bu eylemi yapmasaydı ne olurdu?
-- **Kural testi:** Finaldeki her fiziksel/toplumsal sonuç, yukarıdaki mekanizmadan çıkar mı? Çıkmıyorsa ya sonucu değiştir ya da gerekli nedeni daha önce kur.
+
+### Kural → tetikleyici → final eylemi kontrolü
+Finali yazmadan önce aşağıdaki eşleştirmeyi açıkça tamamla:
+
+| Kontrol | Yanıt |
+|---|---|
+| Kuralın çalışması için gereken tetikleyici koşul(lar) | |
+| Finalde karakterin yaptığı gözlenebilir eylem | |
+| Bu eylem tetikleyici koşulların hangilerini karşılıyor? | |
+| Kuralın bu koşullarda izin verdiği doğrudan sonuç | |
+| Metinde gerçekleşen sonuç | |
+| Sonuç kuraldan çıkıyor mu? (Evet / Hayır / Belirsiz) | |
+
+**Geçiş şartı:** Sonuç "Hayır" ise final değiştirilmeli veya eksik neden daha önce sahnelenmeli. "Belirsiz" ise kuralın sınırı ve tetikleyicisi sadeleştirilmeli. Kural "rastgele" seçim yapıyorsa kullanıcı onayıyla belirli bir seçenek seçemez; seçim kullanıcıya bırakılıyorsa kural baştan buna göre tanımlanmalıdır. "Uzlaşma" gibi karşılıklı şart varsa tek taraflı itiraf, sessizlik veya tepki bu şartı kendiliğinden karşılamaz.
+
+Bu kontrol anlamsal bir editoryal karşılaştırmadır; otomatik betiğin yaptığı bir doğrulama gibi sunulmaz.
 
 ## C. Dramatik kilit
 - **İstek:** Karakter neyi elde etmek/korumak/önlemek istiyor?
@@ -32,6 +47,8 @@ Bu kart, fikir ile dramatik iskelet arasında doldurulur. Amaç form doldurmak d
 - [ ] Kural tek cümlede anlatılabiliyor.
 - [ ] Mekanizma ve sınır aynı hikâye boyunca değişmiyor.
 - [ ] Gerçek bilgi ve kurgu varsayımı ayrılmış.
+- [ ] Final eylemi tetikleyici koşulları gerçekten karşılıyor.
+- [ ] Gerçekleşen sonuç kuralın izin verdiği sonuç.
 - [ ] Eylem doğrudan sonucu tetikliyor.
 - [ ] Karakterin seçimi olmasa sonuç değişirdi.
 - [ ] Karşı güç sahnede hissediliyor.
