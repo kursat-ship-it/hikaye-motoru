@@ -15,7 +15,7 @@ Son onayı bekleyen bir tur varken yeni tur başlatılırsa, bekleyen tur `hafiz
   "kural_surumu": "<git rev-parse --short HEAD>",
   "zar": {"alan": "", "kisit": "", "duyu": "", "fiil": "", "il": "", "yontem": ""},
   "tohum": {"kategori": "", "gercek": "", "kaynak": "", "soru": ""},
-  "fikir": {"sapma": "", "mekanizma": "", "kimin_hikayesi": "", "ne_degisir": "", "ana_hamle": ""},
+  "fikir": {"sapma": "", "mekanizma": "", "sinir": "", "kimin_hikayesi": "", "istek": "", "engel": "", "secim": "", "bedel": "", "sonuc": "", "ne_degisir": "", "ana_hamle": ""},
   "eksenler": {"sapma_turu": "", "ton": "", "yapi": "", "zaman": "", "olcek": "", "final": "", "duygu": "", "yerel_doku": "", "hook": ""},
   "iskelet": {"hook": "", "final": "", "beatler": []},
   "dosya": ""
@@ -35,6 +35,12 @@ Onaylanan her hikaye için bir satır (7. aşamada yazılır).
 | zar | Kodun çektiği alan, kısıt, duyu, fiil, il, yöntem |
 | sapma | Tek spekülatif kural, tek cümle |
 | mekanizma | Sapmanın hikayede nasıl işlediği, serbest metin |
+| sinir | Kuralın çalışmadığı veya kapsamadığı durum, serbest metin |
+| istek | Karakterin somut isteği |
+| engel | İsteğin önündeki somut engel |
+| secim | Karakterin yaptığı karar veya eylem |
+| bedel | Kararın kaybettirdiği veya riske attığı şey |
+| sonuc | Kararın doğurduğu gözlenebilir sonuç |
 | insan_secimi | Karakterin hikayeyi yürüten seçimi ya da eğilimi, serbest metin |
 | ne_degisir | Karakterin gündeliğinde değişen şey |
 | ana_hamle | Hikayenin ana anlatı hamlesi, birkaç sade kelime, konu değil |

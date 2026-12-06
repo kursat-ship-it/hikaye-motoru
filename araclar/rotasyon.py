@@ -154,10 +154,14 @@ def aday(veri):
         if veri.get(e) == d:
             hatalar.append(f"{e}: '{d}' son {ARDISIK_MAX} hikayede üst üste kullanıldı")
     secilmemis = [e for e in tablo if e not in veri]
-    for k in ks[-FARK_PENCERE:]:
-        fark = sum(1 for e in veri if eksen(k, e) != veri[e])
-        if fark + len(secilmemis) < FARK_MIN:
-            hatalar.append(f"'{k.get('tur_id', '?')}' ile yalnızca {fark} eksende farklı (en az {FARK_MIN})")
+    # Eksik aday eksenleri otomatik olarak "farklı" sayılmaz.
+    # Çeşitlilik karşılaştırması ancak aday en az FARK_MIN eksen içerdiğinde anlamlıdır.
+    cesitlilik_kontrolu = len(veri) >= FARK_MIN
+    if cesitlilik_kontrolu:
+        for k in ks[-FARK_PENCERE:]:
+            fark = sum(1 for e in veri if eksen(k, e) != veri[e])
+            if fark < FARK_MIN:
+                hatalar.append(f"'{k.get('tur_id', '?')}' ile yalnızca {fark} eksende farklı (en az {FARK_MIN})")
     pencere = ks[-(SIKLIK_PENCERE - 1):]
     for e, d in veri.items():
         adet = sum(1 for k in pencere if eksen(k, e) == d) + 1
@@ -167,7 +171,8 @@ def aday(veri):
         adet = sum(1 for k in pencere if eksen(k, "sapma_turu") == "teknoloji") + 1
         if adet > TEKNOLOJI_MAX:
             hatalar.append(f"sapma_turu: son {SIKLIK_PENCERE}'da {adet} teknoloji olur (en çok {TEKNOLOJI_MAX})")
-    print(json.dumps({"gecti": not hatalar, "hatalar": hatalar, "henuz_secilmemis": secilmemis},
+    print(json.dumps({"gecti": not hatalar, "hatalar": hatalar, "henuz_secilmemis": secilmemis,
+                       "cesitlilik_kontrolu": "yapildi" if cesitlilik_kontrolu else "aday en az 4 eksen içermediği için atlandı"},
                      ensure_ascii=False, indent=2))
     return 0 if not hatalar else 1
 
