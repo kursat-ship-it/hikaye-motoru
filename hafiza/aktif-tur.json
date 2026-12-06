@@ -18,32 +18,32 @@
     "soru": "Ya insanların gelecekleri hakkında söylenen sözler, bir başkasının hayatında bağlayıcı kararlar hâline gelseydi?"
   },
   "fikir": {
-    "sapma": "Bir falı dinleyen kişi, falın işlendiği röntgen filminin kenarına dokunursa söylenen gelecek onun için bağlayıcı olur.",
-    "mekanizma": "Falcı, kehaneti röntgen filmi üzerine işler; dinleyen kişinin filme dokunması kehaneti bağlayıcı kılar.",
+    "sapma": "Bir falı dinleyen kişi, falın işlendiği röntgen filminin kenarına dokunursa söylenen gelecek fiziksel olarak gerçekleşir.",
+    "mekanizma": "Falcı, kehaneti röntgen filmi üzerine işler; dinleyen kişinin filme dokunması kehaneti fiziksel olarak gerçekleştirir.",
     "kimin_hikayesi": "Karaman'da annesinin yaşadığı apartmanı tahliye eden Murat ve falcı annesi Nermin.",
-    "ne_degisir": "Murat, annesinin söylediği son çıkış kehaneti nedeniyle binadan en son ayrılmak zorunda kalır.",
+    "ne_degisir": "Murat, annesinin söylediği son çıkış kehanetini dokunarak kabul eder ve binadan en son ayrılır.",
     "ana_hamle": "tahliye prosedürünü anne-oğul vedasına dönüştürmek"
   },
   "eksenler": {
-    "sapma_turu": "yasa-burokrasi",
-    "ton": "huzunlu",
-    "yapi": "diyalog",
-    "zaman": "paralel-simdi",
+    "sapma_turu": "fizik",
+    "ton": "sicak",
+    "yapi": "gozlemci",
+    "zaman": "alternatif-gecmis",
     "olcek": "aile-apartman",
-    "final": "sessiz",
-    "duygu": "ozlem",
+    "final": "duygusal-ters-kose",
+    "duygu": "aci-tebessum",
     "yerel_doku": "arka-plan",
-    "hook": "imkansiz-is"
+    "hook": "diyalog-ortasi"
   },
   "iskelet": {
-    "hook": "Bir falcı, oğluna tahliye emri verdi.",
-    "final": "Murat anahtarı almadı. Annesinin elini tuttu.",
+    "hook": "Bu binadan en son sen çıkacaksın.",
+    "final": "Annesi anahtarı Murat'ın cebine bıraktı. Murat, cebindeki anahtarı değil, annesinin elini tuttu.",
     "beatler": [
-      "Murat annesinin yaşadığı apartmanı tahliye etmek için gelir.",
-      "Nermin, röntgen filmine işlediği falda Murat'ın binadan en son çıkacağını söyler.",
-      "Murat filme dokunur ve kehanet bağlayıcı olur.",
-      "Murat sakinleri indirir, annesini de dışarı çıkarır.",
-      "Dışarıda anahtar annede kalır; Murat annesinin elini tutar."
+      "Karaman'da bir apartman tahliye edilirken Nermin mutfağını toplar.",
+      "Nermin röntgen filmine işlediği falda Murat'ın binadan en son çıkacağını söyler.",
+      "Murat filme dokunur ve kehanet gerçekleşmeye başlar.",
+      "Murat sakinleri indirir; Nermin eşyalarını toplar ve önce çıkar.",
+      "Murat son daireyi kontrol edip çıkar; annesi anahtarı verir, o elini tutar."
     ]
   },
   "dosya": "hikayeler/2026-12-06-son-cikan.md",
@@ -51,6 +51,6 @@
     "tohum": "teknoloji veya gözetim haberi",
     "fikir": "falcılığın geleceği doğru tahmin etmesi",
     "format": "hüzünlü gözlemci anlatım ve twist final",
-    "iskelet": "çarpıcı dünya-kuralı hook'u ve açıklayıcı final"
+    "iskelet": "açılışta dünya kuralını açıklayan hook"
   }
 }
