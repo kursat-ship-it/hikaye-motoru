@@ -1,6 +1,6 @@
 {
   "tur_id": "2026-12-06-b",
-  "asama": 4,
+  "asama": 7,
   "baslangic": "2026-12-06T14:18:00+03:00",
   "kural_surumu": "40b95c0",
   "zar": {
@@ -33,8 +33,19 @@
     "olcek": "toplumsal",
     "final": "dongusel",
     "duygu": "huzursuzluk",
-    "yerel_doku": "arka-plan"
+    "yerel_doku": "arka-plan",
+    "hook": "dunya-kurali"
   },
-  "iskelet": {},
-  "dosya": ""
+  "iskelet": {
+    "hook": "Bin dokuz yüz kırk iki kışında Ardahan'da ekmeğe dokunulmadı. Karneye bağlanan, ışıktı.",
+    "final": "Ertesi kış yine ışık karneye bağlandı, bu kez köşe de; Zöhre Ana'nın adı listede yoktu.",
+    "beatler": [
+      "ışık karnesi ve deride biriken güneş",
+      "pazarın güneşli köşesi ve Zöhre Ana",
+      "iade başvurusu",
+      "sahibi belirsiz mühürü, köşede kimse oturmuyor",
+      "döngüsel final"
+    ]
+  },
+  "dosya": "hikayeler/2026-12-06-isik-karnesi.md"
 }
