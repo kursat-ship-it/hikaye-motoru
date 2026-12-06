@@ -3,106 +3,79 @@
 Bu dosya, fikir ile yazım arasındaki zorunlu düşünme katmanıdır. Amaç daha fazla form doldurmak değil, yazıya başlamadan önce hikâyenin gerçekten çalışıp çalışmadığını anlamaktır.
 
 ## 1. Fikir ile hikâye arasındaki fark
-
 Bir fikir, ilginç bir dünya kuralı veya varsayımdır. Hikâye ise bu kural yüzünden bir insanın yapmak zorunda kaldığı seçim ve seçimin bedelidir.
-
-Şu cümle tek başına hikâye değildir: "İnsanların anıları kiralanabiliyor."
-Şu zincir hikâyenin çekirdeğidir: "Babasının anısını kiraya veren kadın, babasının kendisini hatırladığı son günü geri almak için kardeşinin anısını riske atar."
-
-Fikir aşamasında temayı, duyguyu veya final cümlesini bulmuş olmak hikâyenin hazır olduğu anlamına gelmez.
+"İnsanların anıları kiralanabiliyor" tek başına hikâye değildir. Kural, karakterin gündelik ihtiyacını bozduğunda ve onu bedelli bir eyleme zorladığında hikâye başlar.
 
 ## 2. Spekülatif kural sözleşmesi
+Yazımdan önce Kural ve Nedensellik Kartı'nı doldur:
+- **Kural:** Normalden farklı olan tek şey ne?
+- **Mekanizma:** Fiziksel, toplumsal veya teknik olarak nasıl işliyor?
+- **Sınır:** Nerede çalışmıyor?
+- **Bedel/yan etki:** Kaçınılmaz maliyeti ne?
+- **Gözlenebilir sonuç:** İzleyici çalıştığını hangi olaydan anlayacak?
 
-Yazımdan önce aşağıdaki alanları kısa ve somut biçimde doldur:
-
-- **Kural:** Bu dünyada normalden farklı olan tek şey ne?
-- **Mekanizma:** Kural fiziksel, toplumsal veya teknik olarak nasıl işliyor?
-- **Sınır:** Nerede çalışmıyor? Kimleri veya hangi durumları kapsamıyor?
-- **Bedel / yan etki:** Kuralın kaçınılmaz maliyeti ne?
-- **Gözlenebilir sonuç:** İzleyici bu kuralın çalıştığını hangi olaydan anlayacak?
-
-Kural tek cümlede anlatılamıyorsa veya mekanizması açıklanamıyorsa henüz yazıma geçme. İkinci bir spekülatif kural ekleyerek ilk kuraldaki boşluğu kapatma.
+Kural tek cümlede anlatılamıyorsa veya mekanizması açıklanamıyorsa yazıma geçme. İkinci bir spekülatif kural ekleyerek boşluğu kapatma.
 
 ### Gerçeklik kontrolü
+Gerçek olguyu spekülatifmiş gibi sunma. Gerçek bilgi ile kurgu varsayımını ayır. Bilimsel/teknik ayrıntı hikâyede işlem yapıyorsa doğrula; emin değilsen kesin bilgi gibi yazma. Gerçek bir teknoloji zaten olayı açıklıyorsa spekülatif sapma nerede başlıyor, açıkça belirt.
 
-- Önerilen olay günümüzde bilinen biyoloji, fizik veya toplumsal pratikle zaten açıklanabiliyor mu?
-- Gerçek bir olgu spekülatifmiş gibi sunuluyor mu?
-- Araştırmadan alınan bilgi yalnızca dekor mu, yoksa kuralın mantığını gerçekten destekliyor mu?
+## 3. Karakter, karşı güç ve dramatik sözleşme
+- **Kim:** Olay kimin başına geliyor?
+- **Somut istek:** Şu anda neyi elde etmek, korumak veya engellemek istiyor?
+- **Kişisel neden:** Neden özellikle onun için önemli?
+- **Karşı güç:** Kim veya ne buna direniyor? Kişi, kurum, para, zaman, fiziksel koşul, ilişki, yükümlülük veya karakterin kendi çelişkisi olabilir.
+- **Baskı:** Beklemenin somut bedeli ne? Neden şimdi?
+- **Seçenekler:** En az iki uygulanabilir eylem ne?
+- **Bedel:** Her seçenekte ne kaybedilecek?
+- **Karar:** Hangi gözlenebilir eylemi yapıyor?
+- **Sonuç:** Eylem dünyada veya ilişkide neyi değiştiriyor?
 
-Gerçek bir olgu hikâyenin tohumu olabilir; fakat spekülatif sapma onun ötesinde, açıkça tanımlanmış bir değişiklik olmalı. Emin olunmayan bilimsel iddialar gerçek diye yazılmaz.
-
-## 3. Karakter ve dramatik sözleşme
-
-Şunları cevaplayamıyorsan karakter henüz hikâyeyi taşıyamaz:
-
-- **Kim:** Bu olay kimin başına geliyor?
-- **Somut isteği:** Şu anda neyi elde etmek, korumak veya engellemek istiyor?
-- **Kişisel nedeni:** Bu şey neden özellikle onun için önemli?
-- **Engel:** İsteğine ne veya kim engel oluyor?
-- **Seçenekler:** Önünde gerçekten hangi iki veya daha fazla eylem var?
-- **Bedel:** Her seçeneği seçerse ne kaybedecek?
-- **Karar:** Hikâyede hangi eylemi yapıyor?
-- **Sonuç:** Bu eylem dünyada veya ilişkide neyi geri döndürülemez biçimde değiştiriyor?
-
-Karakterin içinden "üzülmesi", "tereddüt etmesi" veya "sorumluluk hissetmesi" tek başına çatışma değildir. Tereddüt, iki seçeneğin de anlaşılır ve bedelli olduğu durumda doğar.
+İçsel tereddüt tek başına çatışma değildir. Karakterin önündeki seçeneklerin ikisi de anlamlı ve bedelliyse tereddüt doğar. Dışsal kötü adam zorunlu değildir; ancak direnç sahnede hissedilmelidir.
 
 ## 4. Neden-sonuç zinciri
+**İstek → Karşı güç → Baskı → Seçenekler → Karar → Doğrudan sonuç → Duygusal yankı**
 
-Hikâyenin omurgasını tek satırlık oklarla yaz:
+Her halka öncekinin sonucu olmalı. Bir olay çıkarıldığında sonraki olaylar değişmiyorsa o olay dekor/dolgu olabilir.
+- Karakter neden şimdi harekete geçiyor?
+- Beklerse ne kaybedecek?
+- Karar anında hangi seçenekler gerçekten mümkün?
+- Karakter karar vermese ne olurdu?
+- Karar başka türlü olsaydı final nasıl değişirdi?
+- Final, daha önce kurulmuş hangi fiziksel/toplumsal/ilişkisel olayın sonucu?
 
-**İstek → Engel → Baskı → Seçim → Sonuç**
+"Çünkü sistem böyle", "gizemli biçimde" veya tesadüf tek başına nedensellik değildir. Sonuç, kuralın mekanizmasından ve karakterin eyleminden çıkmalı.
 
-Her halka bir öncekinin sonucu olmalı. Bir olay çıkarıldığında sonraki olaylar değişmiyorsa o olay muhtemelen dekor veya dolgudur.
+## 5. Çatışmayı sahneleme
+Çatışmayı özetleme; karakterin önünde gerçekleşen bir direnç olarak yaz.
+- Karşı güç bir şey yapar, reddeder, geciktirir, eksiltir veya bedel talep eder.
+- Karakter bir hamle dener.
+- Hamle sorunu tamamen çözmez; yeni bir maliyet veya daha zor bir seçenek doğurur.
+- Karar anında karakterin neyi seçtiği ve neyden vazgeçtiği anlaşılır.
 
-Şu testleri uygula:
+Her hikâyede kovalamaca, tehdit veya zaman sayacı gerekmez. Sessiz ve içsel hikâyede de direnç, karakterin iki ihtiyacının aynı anda karşılanamamasından doğabilir. Ancak bu çelişki somut bir davranışa dönüşmelidir.
 
-1. Karakter neden şimdi harekete geçiyor?
-2. Baskı artmazsa neden bekleyemiyor?
-3. Karar anında hangi seçenekler açık?
-4. Karakterin kararı olmasa ne olurdu?
-5. Final, daha önce kurulmuş hangi olayın sonucu?
+## 6. Duygusal zemin
+İlişkiyi açıklamayla değil, küçük ve özgül davranışla göster. Duygusal nesne kullanıyorsan karakterle bağını önceden kur. Nesne duygunun yerine geçmez. Finalde karakterin kaybı/arzusuyla ilgili bir şey gerçekten değişsin.
 
-Cevapları "çünkü öyle", "sistem böyle", "gizemli biçimde" gibi açıklamalarla geçiştirme.
+## 7. Final sözleşmesi
+Final yeni kural, karakter veya açıklanmamış gizem eklememeli. Kararın doğrudan sonucunu gösterebilir veya önceden kurulmuş bir ayrıntıyı yeniden anlamlandırabilir. Temayı açıklayan son cümle çoğu zaman görüntünün etkisini azaltır. Son görüntü/eylem yeterliyse bitir.
 
-## 5. Duygusal zemin
+## 8. Tek dinleyiş testi
+- İlk birkaç cümlede kim, ne istiyor ve hangi kural dünyayı değiştiriyor?
+- Özne, nesne, zaman ve zamir göndermeleri açık mı?
+- Dinleyici her olayın neden olduğunu takip edebiliyor mu?
+- Seçim anında seçenekler ve bedeller duyuluyor mu?
+- Final açıklama paragrafı olmadan anlaşılabiliyor mu?
 
-Duyguyu bir nesneye yükleyip izleyicinin kendiliğinden hissetmesini bekleme. Not, fotoğraf, bilet, çiçek, tohum, oyuncak veya eski kitap ancak karakterle kurulmuş somut bir ilişki varsa anlam taşır.
-
-Duygusal etki için:
-- İlişkiyi geçmişe dair açıklamayla değil, küçük ve özgül bir davranışla göster.
-- Karakterin neyi kaybettiğini önceden kur.
-- Finaldeki eylem, bu kaybı veya arzuyu değiştirsin.
-- Duyguyu anlatıcıya adlandırma; izleyici davranıştan çıkarsın.
-
-## 6. Final sözleşmesi
-
-Final yeni bir kural, yeni bir karakter veya açıklanmamış gizem eklememeli. Önceden kurulmuş bir ayrıntıyı yeniden anlamlandırabilir, kararın bedelini gösterebilir veya olayın sessiz sonucunu bırakabilir.
-
-Finali şu soruyla denetle: "Bu son cümle olmasa da hikâye aynı şekilde mi biterdi?" Cevap evetse final yalnızca süslü bir kapanış olabilir.
-
-## 7. Sesli dinleme testi
-
-Metin ekranda okunmayacak, bir kez dinlenecek.
-
-- Ana kural ilk birkaç cümlede anlaşılmalı.
-- Kişi, nesne ve zamirlerin kime/neye gönderme yaptığı açık olmalı.
-- İzleyici bir cümleyi kaçırdığında bütün mekanizmayı kaybetmemeli.
-- Sonuç, açıklama paragrafına ihtiyaç duymadan anlaşılmalı.
-- Bilgi yükü aynı cümleye yığılmamalı.
-
-Her beat için sor: "İzleyici bu anda ne biliyor, ne merak ediyor, neyi yanlış anlayabilir?"
-
-## 8. Yazıma geçiş kapısı
-
-Aşağıdakilerin tamamı karşılanmadan yazıma geçme:
-
-- [ ] Tek ve özgün spekülatif sapma açık.
-- [ ] Mekanizma, sınır ve gözlenebilir sonuç belli.
+## 9. Yazıma geçiş kapısı
+Şunların tamamı karşılanmadan yazıma geçme:
+- [ ] Tek ve özgün kural; mekanizma, sınır, bedel, gözlenebilir sonuç belli.
 - [ ] Karakterin somut isteği ve kişisel nedeni belli.
-- [ ] Engel ve baskı var.
-- [ ] Karakterin kararı ve gerçek bedeli belli.
+- [ ] Karşı güç ve beklemenin bedeli belli.
+- [ ] En az iki uygulanabilir seçenek ve her birinin bedeli belli.
+- [ ] Karakterin kararı gözlenebilir bir eylem.
 - [ ] Olaylar neden-sonuç zinciri oluşturuyor.
-- [ ] Final, kurulmuş olaylardan doğuyor.
-- [ ] Hikâye tek dinleyişte anlaşılabilir.
+- [ ] Final kurulmuş olaylardan doğuyor.
+- [ ] Tek dinleyişte anlaşılabilir.
 
-Bir madde eksikse eksik olan katmana dön. Cümleleri parlatmak, tasarım açığını kapatmaz.
+Eksik madde varsa doğru katmana dön. Cümleleri parlatmak tasarım açığını kapatmaz.
