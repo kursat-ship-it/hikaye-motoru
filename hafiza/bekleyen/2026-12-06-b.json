@@ -1,0 +1,51 @@
+{
+  "tur_id": "2026-12-06-b",
+  "asama": 7,
+  "baslangic": "2026-12-06T14:18:00+03:00",
+  "kural_surumu": "40b95c0",
+  "zar": {
+    "alan": "pazarcılık",
+    "kisit": "hikaye bir iade işlemidir",
+    "duyu": "ışık",
+    "fiil": "karneyle dağıtmak",
+    "il": "Ardahan",
+    "yontem": "tükenmez kalem karalaması"
+  },
+  "tohum": {
+    "kategori": "haber",
+    "gercek": "Antalya'da seyyar satıcılar semt pazarlarının çevresindeki belediye kaldırımlarını 2.000–17.500 liraya birbirine devrediyor.",
+    "kaynak": "https://www.turkiyegazetesi.com.tr/gundem/seyyar-saticilar-kaldirimlari-satisa-cikardi-olayi-duyunca-sok-oldum-dalga-gecildigini-sandim-994293",
+    "soru": "Ya şehirde durduğun her metrekare birinden devralınmak zorunda olsaydı?"
+  },
+  "fikir": {
+    "sapma": "İnsan derisi gün ışığını biriktiriyor; uzun kışı insanlar yazdan biriktirdikleri ışıkla geçiriyor.",
+    "mekanizma": "Ardahan'da güneş alan pazar köşeleri pazarcılar arasında binlerce liraya devrediliyor, kışın belediye ışığı karneyle dağıtıyor. Yıllardır en güneşli köşeyi tutan yaşlı bir pazarcı, köşesini satmak yerine belediyeye iade etmeye gidiyor.",
+    "kimin_hikayesi": "Güneşli köşeyi iade eden yaşlı peynirci kadın",
+    "insan_secimi": "Satılabilecek bir şeyi satmayıp geri vermek",
+    "ne_degisir": "Köşe kimsenin olmayınca herkes birkaç dakika güneşte durabiliyor",
+    "ana_hamle": "bir iade işlemi üzerinden tek kişinin jesti"
+  },
+  "eksenler": {
+    "sapma_turu": "biyolojik",
+    "ton": "dusundurucu",
+    "yapi": "gozlemci",
+    "zaman": "alternatif-gecmis",
+    "olcek": "toplumsal",
+    "final": "dongusel",
+    "duygu": "huzursuzluk",
+    "yerel_doku": "arka-plan",
+    "hook": "dunya-kurali"
+  },
+  "iskelet": {
+    "hook": "Bin dokuz yüz kırk iki kışında Ardahan'da ekmeğe dokunulmadı. Karneye bağlanan, ışıktı.",
+    "final": "Ertesi kış yine ışık karneye bağlandı, bu kez köşe de; Zöhre Ana'nın adı listede yoktu.",
+    "beatler": [
+      "ışık karnesi ve deride biriken güneş",
+      "pazarın güneşli köşesi ve Zöhre Ana",
+      "iade başvurusu",
+      "sahibi belirsiz mühürü, köşede kimse oturmuyor",
+      "döngüsel final"
+    ]
+  },
+  "dosya": "hikayeler/2026-12-06-isik-karnesi.md"
+}
