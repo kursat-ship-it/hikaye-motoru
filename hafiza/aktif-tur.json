@@ -1,52 +1,19 @@
 {
-  "tur_id": "2026-12-06-a",
-  "asama": 7,
-  "baslangic": "2026-12-06T13:54:49+03:00",
-  "kural_surumu": "744becc",
+  "tur_id": "2026-12-06-b",
+  "asama": 1,
+  "baslangic": "2026-12-06T14:18:00+03:00",
+  "kural_surumu": "40b95c0",
   "zar": {
-    "alan": "itfaiye",
-    "kisit": "hikaye bir arıza ihbarıyla başlar",
-    "duyu": "tat",
-    "fiil": "açık artırmaya çıkarmak",
-    "il": "Bursa",
-    "yontem": "fotokopi ve faks"
+    "alan": "pazarcılık",
+    "kisit": "hikaye bir iade işlemidir",
+    "duyu": "ışık",
+    "fiil": "karneyle dağıtmak",
+    "il": "Ardahan",
+    "yontem": "tükenmez kalem karalaması"
   },
-  "tohum": {
-    "kategori": "meslek",
-    "gercek": "İzmir Kemeraltı'nın son deniz feneri ustası Yaşar Dağlı 51 yıl sonra işi bıraktı; deniz feneri talebi bitti, şimdi teraryum üretiyor.",
-    "kaynak": "https://www.cnnturk.com/video/turkiye/son-deniz-feneri-ustasiydi-pes-etti-898327",
-    "soru": "Ya karanlıkta yol gösteren hiçbir şeye ihtiyaç kalmasaydı?"
-  },
-  "fikir": {
-    "sapma": "Bursa'da evler kendi havası olan kapalı kapsüller; kimse dışarı çıkmıyor.",
-    "mekanizma": "Kaldırılmamış eski bir yönetmelik gereği mahallede gece boyu bir ışık yanıyor; işi itfaiye devralmış, ışığı kimse görmüyor. Bir kapsülün kapısı arızalanıp açık kalınca ışık ilk kez birine ulaşıyor.",
-    "kimin_hikayesi": "Işığı yakan genç itfaiye eri ve kapısı açık kalan kadın",
-    "insan_secimi": "Kapıyı kapatmak ya da açık bırakmak",
-    "ne_degisir": "Kimsenin görmediği ışık ilk kez birine ulaşıyor",
-    "ana_hamle": "arıza ihbarıyla açılış, işe yaramaz görünen görevin ilk kez işe yaraması"
-  },
-  "eksenler": {
-    "sapma_turu": "teknoloji",
-    "ton": "ironik",
-    "yapi": "itiraf",
-    "zaman": "uzak-gelecek",
-    "olcek": "toplumsal",
-    "final": "kacinilmaz",
-    "duygu": "aci-tebessum",
-    "yerel_doku": "arka-plan",
-    "hook": "itiraf"
-  },
-  "iskelet": {
-    "hook": "İtfaiyede on iki yıldır tek bir yangın söndürmedim. Bir tane çıksın diye dua ettiğim geceler oldu.",
-    "final": "Kapıyı tamir ettim, kapı kapandı, ışığı yine yaktım. Yönetmelik hâlâ yürürlükte. Ben de.",
-    "beatler": [
-      "arıza ihbarı",
-      "itfaiye erinin tek görevi: ışık ve yağın tadı",
-      "kapsüle varış, dışarının tadı",
-      "kadın ışığı soruyor",
-      "tamir",
-      "final"
-    ]
-  },
-  "dosya": "hikayeler/2026-12-06-kimsenin-gormedigi-isik.md"
+  "tohum": {},
+  "fikir": {},
+  "eksenler": {},
+  "iskelet": {},
+  "dosya": ""
 }

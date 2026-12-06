@@ -5,6 +5,7 @@ Her dosya JSON Lines: her satır tek bir JSON nesnesi. Eksen değerleri `kuralla
 ## aktif-tur.json
 
 Yarım kalan turun durumu. Her aşama sonunda güncellenir ve commit'lenir. Tur bitince silinir.
+Son onayı bekleyen bir tur varken yeni tur başlatılırsa, bekleyen tur `hafiza/bekleyen/<tur_id>.json` olarak saklanır.
 
 ```json
 {

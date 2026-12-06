@@ -88,7 +88,7 @@ def aktif_yaz(veri):
 
 def yeni_tur():
     bugun = dt.date.today().isoformat()
-    onceki = {k.get("tur_id") for k in kayitlar()}
+    onceki = {k.get("tur_id") for k in kayitlar()} | {p.stem for p in (HAFIZA / "bekleyen").glob("*.json")}
     harf = next(c for c in "abcdefghijklmnopqrstuvwxyz" if f"{bugun}-{c}" not in onceki)
     try:
         surum = subprocess.run(["git", "-C", str(KOK), "rev-parse", "--short", "HEAD"],
