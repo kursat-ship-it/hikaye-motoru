@@ -1,6 +1,6 @@
 {
   "tur_id": "2026-12-06-a",
-  "asama": 3,
+  "asama": 4,
   "baslangic": "2026-12-06T13:54:49+03:00",
   "kural_surumu": "744becc",
   "zar": {
@@ -26,7 +26,14 @@
     "ana_hamle": "arıza ihbarıyla açılış, işe yaramaz görünen görevin ilk kez işe yaraması"
   },
   "eksenler": {
-    "sapma_turu": "teknoloji"
+    "sapma_turu": "teknoloji",
+    "ton": "ironik",
+    "yapi": "itiraf",
+    "zaman": "uzak-gelecek",
+    "olcek": "toplumsal",
+    "final": "kacinilmaz",
+    "duygu": "aci-tebessum",
+    "yerel_doku": "arka-plan"
   },
   "iskelet": {},
   "dosya": ""
