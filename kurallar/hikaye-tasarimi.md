@@ -12,12 +12,21 @@ Yazımdan önce Kural ve Nedensellik Kartı'nı doldur:
 - **Mekanizma:** Fiziksel, toplumsal veya teknik olarak nasıl işliyor?
 - **Sınır:** Nerede çalışmıyor?
 - **Bedel/yan etki:** Kaçınılmaz maliyeti ne?
-- **Gözlenebilir sonuç:** İzleyici çalıştığını hangi olaydan anlayacak?
+- **Tetikleyici:** Hangi gözlenebilir koşul kuralı çalıştırıyor?
+- **Gözlenebilir sonuç:** İzleyici çalıştığını hangi somut olaydan anlar?
 
 Kural tek cümlede anlatılamıyorsa veya mekanizması açıklanamıyorsa yazıma geçme. İkinci bir spekülatif kural ekleyerek boşluğu kapatma.
 
 ### Gerçeklik kontrolü
 Gerçek olguyu spekülatifmiş gibi sunma. Gerçek bilgi ile kurgu varsayımını ayır. Bilimsel/teknik ayrıntı hikâyede işlem yapıyorsa doğrula; emin değilsen kesin bilgi gibi yazma. Gerçek bir teknoloji zaten olayı açıklıyorsa spekülatif sapma nerede başlıyor, açıkça belirt.
+
+### Kuralın final eylemiyle mantık kontrolü
+Finaldeki eylem, kuralın başta tanımlanan tetikleyici koşullarını karşılamalıdır. Kuralın izin verdiği sonuç ile sahnede gerçekleşen sonuç aynı mantık zincirinden çıkmalıdır. Bu karşılaştırma üç soruyla yapılır:
+1. Kuralın çalışması için ne olması gerekir?
+2. Finalde tam olarak ne oldu?
+3. Olan şey, kuralın tanımlı koşullarında gerçekten mümkün mü?
+
+"Rastgele" çalışan bir sistem belirli seçimi sonradan kullanıcıya onaylatamaz; karşılıklı uzlaşma gerektiren bir mekanizma tek taraflı itirafla tetiklenemez. Böyle bir istisna isteniyorsa kuralın tanımı en baştan değiştirilir ve hikâye boyunca tutarlı uygulanır. Bu kontrol editoryal bir akıl yürütmedir; otomatik metin taraması mantık doğrulaması yapmış gibi sunulmaz.
 
 ## 3. Karakter, karşı güç ve dramatik sözleşme
 - **Kim:** Olay kimin başına geliyor?
@@ -58,7 +67,7 @@ Her hikâyede kovalamaca, tehdit veya zaman sayacı gerekmez. Sessiz ve içsel h
 İlişkiyi açıklamayla değil, küçük ve özgül davranışla göster. Duygusal nesne kullanıyorsan karakterle bağını önceden kur. Nesne duygunun yerine geçmez. Finalde karakterin kaybı/arzusuyla ilgili bir şey gerçekten değişsin.
 
 ## 7. Final sözleşmesi
-Final yeni kural, karakter veya açıklanmamış gizem eklememeli. Kararın doğrudan sonucunu gösterebilir veya önceden kurulmuş bir ayrıntıyı yeniden anlamlandırabilir. Temayı açıklayan son cümle çoğu zaman görüntünün etkisini azaltır. Son görüntü/eylem yeterliyse bitir.
+Final yeni kural, karakter veya açıklanmamış gizem eklememeli. Kararın doğrudan sonucunu gösterebilir veya önceden kurulmuş bir ayrıntıyı yeniden anlamlandırabilir. Varsayılan bitiş, somut eylem, diyalog veya duyusal boşluktur. Son cümle izleyiciye hikâyenin ne anlama geldiğini söylemek yerine olayın sonucunu hissettirmelidir. Soyut yorum ancak hikâyenin yapısı gerektiriyorsa ve somut bir bitiş aynı etkiyi kuramıyorsa kullanılabilir.
 
 ## 8. Tek dinleyiş testi
 - İlk birkaç cümlede kim, ne istiyor ve hangi kural dünyayı değiştiriyor?
@@ -69,7 +78,8 @@ Final yeni kural, karakter veya açıklanmamış gizem eklememeli. Kararın doğ
 
 ## 9. Yazıma geçiş kapısı
 Şunların tamamı karşılanmadan yazıma geçme:
-- [ ] Tek ve özgün kural; mekanizma, sınır, bedel, gözlenebilir sonuç belli.
+- [ ] Tek ve özgün kural; mekanizma, tetikleyici, sınır, bedel, gözlenebilir sonuç belli.
+- [ ] Kuralın final eylemiyle eşleşmesi kontrol edildi.
 - [ ] Karakterin somut isteği ve kişisel nedeni belli.
 - [ ] Karşı güç ve beklemenin bedeli belli.
 - [ ] En az iki uygulanabilir seçenek ve her birinin bedeli belli.

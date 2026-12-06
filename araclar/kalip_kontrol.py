@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hazır gerilim kalıpları ve arşivdeki birebir cümle tekrarlarını işaretler.
+"""Hazır gerilim/tanıtım kalıpları ve arşivdeki birebir cümle tekrarlarını işaretler.
 
 Kullanım: python3 araclar/kalip_kontrol.py hikayeler/<dosya>.md
 Bu araç editoryal karar vermez; yalnızca incelenmesi gereken benzerlikleri bulur.
@@ -18,6 +18,8 @@ GENERIC = [
     "sessizligi bozan tek sey",
     "o an her seyi anladi",
     "yuzunde garip bir huzur vardi",
+    "bu siradan bir",
+    "yeni nesil",
 ]
 MIN_WORDS = 9
 
@@ -49,7 +51,7 @@ def main():
     warnings = []
     for phrase in GENERIC:
         if norm(phrase) in normalized:
-            warnings.append(f"Hazır gerilim kalıbı: '{phrase}'")
+            warnings.append(f"Hazır gerilim/tanıtım kalıbı: '{phrase}'")
     current = sentences(content)
     repeated = sorted({s for s in current if current.count(s) > 1})
     for sentence in repeated:
