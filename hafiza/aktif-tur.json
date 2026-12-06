@@ -1,6 +1,6 @@
 {
   "tur_id": "2026-12-06-c",
-  "asama": 1,
+  "asama": 7,
   "baslangic": "2026-12-06T16:26:20.477+03:00",
   "kural_surumu": "40b95c0",
   "zar": {
@@ -11,9 +11,46 @@
     "il": "Karaman",
     "yontem": "röntgen filmi"
   },
-  "tohum": {},
-  "fikir": {},
-  "eksenler": {},
-  "iskelet": {},
-  "dosya": ""
+  "tohum": {
+    "kategori": "falcılık",
+    "gercek": "15 Kasım 2026'da Reklam Kurulu, fal, büyü ve medyumluk hizmetlerinin çevrimiçi tanıtımlarının durdurulmasına karar verdi.",
+    "kaynak": "https://www.24saatgazetesi.com/ticaret-bakanligi-medyumluk-ve-fal-tanitimlarina-yaptirim-uygulandi",
+    "soru": "Ya insanların gelecekleri hakkında söylenen sözler, bir başkasının hayatında bağlayıcı kararlar hâline gelseydi?"
+  },
+  "fikir": {
+    "sapma": "Bir falı dinleyen kişi, falın işlendiği röntgen filminin kenarına dokunursa söylenen gelecek onun için bağlayıcı olur.",
+    "mekanizma": "Falcı, kehaneti röntgen filmi üzerine işler; dinleyen kişinin filme dokunması kehaneti bağlayıcı kılar.",
+    "kimin_hikayesi": "Karaman'da annesinin yaşadığı apartmanı tahliye eden Murat ve falcı annesi Nermin.",
+    "ne_degisir": "Murat, annesinin söylediği son çıkış kehaneti nedeniyle binadan en son ayrılmak zorunda kalır.",
+    "ana_hamle": "tahliye prosedürünü anne-oğul vedasına dönüştürmek"
+  },
+  "eksenler": {
+    "sapma_turu": "yasa-burokrasi",
+    "ton": "huzunlu",
+    "yapi": "diyalog",
+    "zaman": "paralel-simdi",
+    "olcek": "aile-apartman",
+    "final": "sessiz",
+    "duygu": "ozlem",
+    "yerel_doku": "arka-plan",
+    "hook": "imkansiz-is"
+  },
+  "iskelet": {
+    "hook": "Bir falcı, oğluna tahliye emri verdi.",
+    "final": "Murat anahtarı almadı. Annesinin elini tuttu.",
+    "beatler": [
+      "Murat annesinin yaşadığı apartmanı tahliye etmek için gelir.",
+      "Nermin, röntgen filmine işlediği falda Murat'ın binadan en son çıkacağını söyler.",
+      "Murat filme dokunur ve kehanet bağlayıcı olur.",
+      "Murat sakinleri indirir, annesini de dışarı çıkarır.",
+      "Dışarıda anahtar annede kalır; Murat annesinin elini tutar."
+    ]
+  },
+  "dosya": "hikayeler/2026-12-06-son-cikan.md",
+  "varsayilanlar": {
+    "tohum": "teknoloji veya gözetim haberi",
+    "fikir": "falcılığın geleceği doğru tahmin etmesi",
+    "format": "hüzünlü gözlemci anlatım ve twist final",
+    "iskelet": "çarpıcı dünya-kuralı hook'u ve açıklayıcı final"
+  }
 }
