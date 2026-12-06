@@ -1,6 +1,6 @@
 {
   "tur_id": "2026-12-06-b",
-  "asama": 2,
+  "asama": 3,
   "baslangic": "2026-12-06T14:18:00+03:00",
   "kural_surumu": "40b95c0",
   "zar": {
@@ -17,8 +17,17 @@
     "kaynak": "https://www.turkiyegazetesi.com.tr/gundem/seyyar-saticilar-kaldirimlari-satisa-cikardi-olayi-duyunca-sok-oldum-dalga-gecildigini-sandim-994293",
     "soru": "Ya şehirde durduğun her metrekare birinden devralınmak zorunda olsaydı?"
   },
-  "fikir": {},
-  "eksenler": {},
+  "fikir": {
+    "sapma": "İnsan derisi gün ışığını biriktiriyor; uzun kışı insanlar yazdan biriktirdikleri ışıkla geçiriyor.",
+    "mekanizma": "Ardahan'da güneş alan pazar köşeleri pazarcılar arasında binlerce liraya devrediliyor, kışın belediye ışığı karneyle dağıtıyor. Yıllardır en güneşli köşeyi tutan yaşlı bir pazarcı, köşesini satmak yerine belediyeye iade etmeye gidiyor.",
+    "kimin_hikayesi": "Güneşli köşeyi iade eden yaşlı peynirci kadın",
+    "insan_secimi": "Satılabilecek bir şeyi satmayıp geri vermek",
+    "ne_degisir": "Köşe kimsenin olmayınca herkes birkaç dakika güneşte durabiliyor",
+    "ana_hamle": "bir iade işlemi üzerinden tek kişinin jesti"
+  },
+  "eksenler": {
+    "sapma_turu": "biyolojik"
+  },
   "iskelet": {},
   "dosya": ""
 }
