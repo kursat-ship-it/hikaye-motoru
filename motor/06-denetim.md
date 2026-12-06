@@ -1,12 +1,14 @@
-# 6 · Denetim
+# 6 · Editoryal denetim
 
-**Girdi:** hikaye dosyası, `kurallar/denetim.md`.
+Denetim metni otomatik olarak güzelleştirmez. Önce kök sorunu teşhis eder, sonra yalnızca doğru katmana geri döner.
 
-1. `python3 araclar/denetim.py hikayeler/<dosya>.md --yaz` çalıştır.
-2. Uyarıları `kurallar/denetim.md` içindeki "Uyarılara göre işlem" bölümüne göre düzelt: yalnızca işaretlenen cümle ya da beat değişir. Metin baştan yazılmaz, güzelleştirilmez.
-3. Süre 90 sn'yi aşıyorsa beat çıkarmadan önce Kürşat'a sor. 60 sn'nin altındaysa doldurma.
-4. Bilinçli bırakılan ifadeler `denetim_yoksay` listesine eklenir.
-5. Modelin kontrolleri: çekirdek, `kurallar/varsayilan.md` içindeki yapıştırma testi ve üç soru, `kurallar/platform.md`.
-6. En çok 3 tur. Kalan uyarılar 7. aşamada gösterilir.
+1. `python3 araclar/denetim.py hikayeler/<dosya>.md --yaz` çalıştır. Bu betik biçim, ölçülebilir dil işaretleri ve tahmini süreyi kontrol eder.
+2. Kod uyarılarını mekanik biçimde düzeltme. Doğal Türkçe veya ritim adına cümleleri yapay biçimde kısaltma; uyarı bir tercihse `denetim_yoksay` gerekçesiyle korunabilir.
+3. Ardından `kurallar/denetim.md` içindeki editoryal denetimi uygula. Her başlık için somut metin kanıtı göster.
+4. **Kök neden seç:** kural/mekanizma sorunuysa hikâye tasarımına; karakter/çatışma/sonuç sorunuysa dramatik iskelete; yalnızca ifade sorunuysa yazıma dön.
+5. En fazla iki revizyon turu yap. Her turda önce en önemli 1–3 sorunu düzelt. Bir sorunu çözmek için başka bir sorunu yaratma.
+6. Süre 90 saniyeyi aşıyorsa hangi dramatik beat'in çıkarılabileceğini belirle ve Kürşat'a sor. 60 saniyenin altındaysa sırf hedefi doldurmak için atmosfer veya açıklama ekleme.
+7. Son dinleme testini yap: hikâyeyi yalnızca ses olarak takip eden biri kuralı, karakterin isteğini, seçimini ve sonucu anlayabiliyor mu?
+8. Kalan uyarıları ve bilinçli tercihleri 7. aşamada açıkça göster.
 
 **Kayıt:** `aktif-tur.json` → `asama: 7`. Commit.
